@@ -1,0 +1,117 @@
+{
+  "tasks": [
+    {
+      "id": 1,
+      "title": "Complete React Assignment",
+      "description": "Build a To-Do List application with all features",
+      "status": "Completed",
+      "createdDate": "2024-01-04T10:30:00Z",
+      "userId": 1
+    },
+    {
+      "id": 2,
+      "title": "Learn React Hooks",
+      "description": "Study useState, useEffect, useContext",
+      "status": "Completed",
+      "createdDate": "2024-01-04T09:00:00Z",
+      "userId": 1
+    },
+    {
+      "title": "pora",
+      "description": "sona",
+      "status": "Completed",
+      "createdDate": "2026-01-03T21:34:48.386Z",
+      "id": 3
+    },
+    {
+      "title": "okss",
+      "description": "okaaka",
+      "status": "Completed",
+      "createdDate": "2026-01-03T22:39:19.158Z",
+      "userId": 2,
+      "id": 5,
+      "completedAt": "2026-01-03T22:39:27.840Z"
+    }
+  ],
+  "activities": [
+    {
+      "actionType": "update",
+      "taskId": 1,
+      "taskTitle": "Complete React Assignment",
+      "timestamp": "2026-01-03T21:26:40.798Z",
+      "description": "Task updated: Complete React Assignment marked as Completed",
+      "id": 1,
+      "userId": 1
+    },
+    {
+      "actionType": "delete",
+      "taskId": 3,
+      "taskTitle": "frontend",
+      "timestamp": "2026-01-03T21:29:12.211Z",
+      "description": "Task deleted: frontend",
+      "id": 2,
+      "userId": 1
+    },
+    {
+      "actionType": "add",
+      "taskId": 3,
+      "taskTitle": "pora",
+      "timestamp": "2026-01-03T21:34:48.418Z",
+      "description": "Task created: pora",
+      "id": 3,
+      "userId": 1
+    },
+    {
+      "actionType": "update",
+      "taskId": 3,
+      "taskTitle": "pora",
+      "timestamp": "2026-01-03T21:36:01.291Z",
+      "description": "Task updated: pora marked as Completed",
+      "id": 4,
+      "userId": 1
+    },
+    {
+      "actionType": "add",
+      "taskId": 5,
+      "taskTitle": "okss",
+      "timestamp": "2026-01-03T22:39:19.192Z",
+      "description": "Task created: okss",
+      "userId": 2,
+      "id": 7
+    },
+    {
+      "actionType": "update",
+      "taskId": 5,
+      "taskTitle": "okss",
+      "timestamp": "2026-01-03T22:39:27.875Z",
+      "description": "Task updated: okss marked as Completed",
+      "userId": 2,
+      "id": 8
+    },
+    {
+      "actionType": "delete",
+      "taskId": 4,
+      "taskTitle": "2345",
+      "timestamp": "2026-01-03T22:43:26.465Z",
+      "description": "Task deleted: 2345",
+      "userId": 2,
+      "id": 9
+    }
+  ],
+  "users": [
+    {
+      "id": 1,
+      "username": "demo",
+      "password": "demo123",
+      "email": "demo@example.com",
+      "createdAt": "2024-01-01T10:00:00Z"
+    },
+    {
+      "username": "deb",
+      "password": "1234567890",
+      "email": "deb@mail.com",
+      "createdAt": "2026-01-03T22:11:20.302Z",
+      "id": 2
+    }
+  ]
+}
